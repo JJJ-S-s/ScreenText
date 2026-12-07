@@ -1,0 +1,10 @@
+pillow>=10.0
+pynput>=1.7
+uiautomation>=2.0
+winrt-runtime>=3.0
+winrt-Windows.Media.Ocr
+winrt-Windows.Graphics.Imaging
+winrt-Windows.Storage.Streams
+winrt-Windows.Storage
+winrt-Windows.Foundation
+winrt-Windows.Globalization
